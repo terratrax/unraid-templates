@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Maintainer>
-  <Icon>https://s3.ultimus.cloud/ultimus-static/terratrax/terratrax.png</Icon>
+  <Icon>https://raw.githubusercontent.com/terratrax/unraid-templates/main/images/terratrax.png</Icon>
   <Profile>
     General technologist and self-hoster.
   </Profile>
