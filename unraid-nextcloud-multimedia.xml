@@ -47,7 +47,7 @@ docker exec --user 99 Nextcloud php occ db:convert-filecache-bigint --no-interac
   <Category>Cloud: MediaServer:Video MediaServer:Photos</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/terratrax/unraid-templates/main/unraid-nextcloud-multimedia</TemplateURL>
-  <Icon>https://s3.ultimus.cloud/ultimus-static/terratrax/nextcloud_mm.png</Icon>
+  <Icon>https://raw.githubusercontent.com/terratrax/unraid-templates/main/images/nextcloud_mm.png</Icon>
   <ExtraParams>--user 99:100</ExtraParams>
   <PostArgs/>
   <CPUset/>
